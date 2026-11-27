@@ -1,0 +1,30 @@
+name: Bug report
+description: Report a problem with WASD Move.
+labels: ["bug"]
+body:
+  - type: input
+    id: versions
+    attributes:
+      label: Game and mod versions
+      placeholder: "Starsector 0.98.5a-RC8, WASD Move 0.1.3"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the keys or mouse actions you used and any relevant rebindings.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened?
+      description: Describe what you expected and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Other active mods and relevant log excerpts can help. Remove personal information before posting.

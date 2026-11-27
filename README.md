@@ -21,6 +21,8 @@ Starsector binds **S** to **Bring fleet to a stop or move very slowly** by defau
 
 You can change the movement keys in `data/config/wasdmove.json` inside the mod folder. Use LWJGL key names such as `W`, `UP`, or `NUMPAD8`, then reload your campaign. Menus and combat use their usual controls.
 
-## Reporting an issue
+## Feedback and security
 
-When opening an [issue](https://github.com/mackimmolate/WASDMove/issues), include your Starsector version, any relevant key rebindings, and the steps that reproduce the problem.
+[Report a bug or suggest an improvement](https://github.com/mackimmolate/WASDMove/issues/new/choose). For bugs, include your Starsector and WASD Move versions, any relevant key rebindings, and the steps to reproduce the problem.
+
+[Report a security vulnerability privately](https://github.com/mackimmolate/WASDMove/security/advisories/new). See the [security policy](SECURITY.md) for what to include.
